@@ -7,7 +7,7 @@ Kquery works in the same way as jquery, however, many of the events or functions
 ### CDN
 
 ```html
-<script type="module" src="https://cdn.jsdelivr.net/gh/Neyunse/kquery/dist/kquery.browser.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/Neyunse/kquery/dist/kquery.browser.min.js"></script>
 ```
 
 ## Some examples
