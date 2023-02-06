@@ -75,7 +75,7 @@ const { tag } = _k('button').getDataSets()
 
 It removes all the children of the element.
 
-## .hasClass(str)
+## .hasClass(className)
 
 This function returns true if the element has the class, and false if it doesn't.
 
