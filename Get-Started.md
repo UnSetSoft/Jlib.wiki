@@ -86,6 +86,73 @@ if (_k("nav").hasClass("active")){
 
 ```
 
+## .toggleClass(className)
+
+If the element has the class, remove it. If it doesn't have the class, add it.
+
+## .style(obj / string, value)
+If the first argument is a string, then set the style property of the element to the value of the second argument. If the first argument is an object, then set the style property of the element to the value of the object.
+
+```javascript
+
+_k("#box").style("opacity", 0.5)
+
+// _k("#box").style("width", "200px")
+/* _k("#box").style({
+   width : "200px",
+   height: "200px",
+   background: "red"
+})
+*/
+```
+
+## .append(child)
+The append function takes a child element and appends it to the current element. 
+
+```javascript
+
+const p = document.createElement("p")
+_k("div").append("Hello world!",p)
+
+```
+
+## .remove()
+
+The remove() function removes the element from the DOM.
+
+# API Animate
+With this, each element can have a predefined animation or create a custom one.
+
+## .animate().fadeIn(opt)
+Display the matched elements by fading them to opaque.
+
+## .animate().fadeOut(opt)
+
+Hide the matched elements by fading them to transparent.
+
+## .animate().anime(keyframes, opt)
+
+> The param `opt` is optional. but if is passed is an object with `duration` and  `iterations`
+
+### Examples
+```javascript
+_k("div").animate().fadeIn({
+         duration: 400,
+         iterations: 1
+})
+
+_k("div").animate().fadeOut({
+         duration: 400,
+         iterations: 1
+})
+
+_k('#box').animate().anime([
+   {transform: 'rotate(360deg)'}
+])
+```
+
+
+
 # API Remote
 
 this uses fetch, so the options are the same as fetch. However, method is already included by default; the other fetch options such as body, headers, mode etc. are available for inclusion. [Fetch options](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch#supplying_request_options)
