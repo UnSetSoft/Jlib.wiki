@@ -131,6 +131,8 @@ Hide the matched elements by fading them to transparent.
 
 ## .animate().anime(keyframes, opt)
 
+The animate function takes two arguments, keyframes and opt, and returns the element with the animation applied.
+
 > The param `opt` is optional. but if is passed is an object with `duration` and  `iterations`
 
 ### Examples
