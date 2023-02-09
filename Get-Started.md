@@ -10,6 +10,10 @@
 ```
 > You can check the list of versions [here](https://www.jsdelivr.com/package/gh/Neyunse/kquery?nav=config), or [here](https://github.com/Neyunse/kquery/releases). Note that importing with the unversioned option may not have all the latest changes, as jsdelivr takes time to process the changes in the code. 
 
+### VsCode Extension
+
+This lib now has a vscode extension, it can be downloaded from [here](https://marketplace.visualstudio.com/items?itemName=Neyunse.kquery)
+
 # API
 
 ## .load(fn)
