@@ -2,13 +2,13 @@
 
 ### CDN
 ```html
-<script src="https://cdn.jsdelivr.net/gh/Neyunse/kquery/dist/kquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/UnSetSoft/kquery/dist/kquery.min.js"></script>
 
 <!-- by means of a specific version
-<script src="https://cdn.jsdelivr.net/gh/Neyunse/kquery@[version]/dist/kquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/UnSetSoft/kquery@[version]/dist/kquery.min.js"></script>
 -->
 ```
-> You can check the list of versions [here](https://www.jsdelivr.com/package/gh/Neyunse/kquery?nav=config), or [here](https://github.com/Neyunse/kquery/releases). Note that importing with the unversioned option may not have all the latest changes, as jsdelivr takes time to process the changes in the code. 
+> You can check the list of versions [here](https://www.jsdelivr.com/package/gh/UnSetSoft/kquery?nav=config), or [here](https://github.com/UnSetSoft/kquery/releases). Note that importing with the unversioned option may not have all the latest changes, as jsdelivr takes time to process the changes in the code. 
 
 ### VsCode Extension
 
