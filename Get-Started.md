@@ -2,17 +2,13 @@
 
 ### CDN
 ```html
-<script src="https://cdn.jsdelivr.net/gh/UnSetSoft/kquery/dist/kquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/UnSetSoft/Ryunix/dist/ryunix.min.js"></script>
 
 <!-- by means of a specific version
-<script src="https://cdn.jsdelivr.net/gh/UnSetSoft/kquery@[version]/dist/kquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/UnSetSoft/Ryunix@[version]/dist/ryunix.min.js"></script>
 -->
 ```
-> You can check the list of versions [here](https://www.jsdelivr.com/package/gh/UnSetSoft/kquery?nav=config), or [here](https://github.com/UnSetSoft/kquery/releases). Note that importing with the unversioned option may not have all the latest changes, as jsdelivr takes time to process the changes in the code. 
-
-### VsCode Extension
-
-This lib now has a vscode extension, it can be downloaded from [here](https://marketplace.visualstudio.com/items?itemName=Neyunse.kquery)
+> You can check the list of versions [here](https://www.jsdelivr.com/package/gh/UnSetSoft/Ryunix?nav=config), or [here](https://github.com/UnSetSoft/Ryunix/releases). Note that importing with the unversioned option may not have all the latest changes, as jsdelivr takes time to process the changes in the code. 
 
 # API
 
@@ -21,8 +17,8 @@ This lib now has a vscode extension, it can be downloaded from [here](https://ma
 If the DOM is ready, run the function, otherwise wait until it is ready and then run the function.
 
 ```javascript
-_k().load(() => {
-   _k("nav").addClass("active")
+_r().load(() => {
+   _r("nav").addClass("active")
 })
 ```
 
@@ -63,7 +59,7 @@ This function replaces the class name of the element with the new class name
 This function returns the dataset of the single element.
 
 ```javascript
-const { tag } = _k('#hot').getDataSet()
+const { tag } = _r('#hot').getDataSet()
 ```
 
 ## .getDataSets()
@@ -71,7 +67,7 @@ const { tag } = _k('#hot').getDataSet()
 Same has `.getDataSet()` but, this get data from all elements.
 
 ```javascript
-const { tag } = _k('button').getDataSets()
+const { tag } = _r('button').getDataSets()
 ```
 
 ## .removeChildrens()
@@ -83,7 +79,7 @@ It removes all the children of the element.
 This function returns true if the element has the class, and false if it doesn't.
 
 ```javascript
-if (_k("nav").hasClass("active")){
+if (_r("nav").hasClass("active")){
   console.log("The nav is actived!")
 }
 
@@ -98,10 +94,10 @@ If the first argument is a string, then set the style property of the element to
 
 ```javascript
 
-_k("#box").style("opacity", 0.5)
+_r("#box").style("opacity", 0.5)
 
-// _k("#box").style("width", "200px")
-/* _k("#box").style({
+// _r("#box").style("width", "200px")
+/* _r("#box").style({
    width : "200px",
    height: "200px",
    background: "red"
@@ -115,7 +111,7 @@ The append function takes a child element and appends it to the current element.
 ```javascript
 
 const p = document.createElement("p")
-_k("div").append("Hello world!",p)
+_r("div").append("Hello world!",p)
 
 ```
 
@@ -141,17 +137,17 @@ The animate function takes two arguments, keyframes and opt, and returns the ele
 
 ### Examples
 ```javascript
-_k("div").animate().fadeIn({
+_r("div").animate().fadeIn({
          duration: 400,
          iterations: 1
 })
 
-_k("div").animate().fadeOut({
+_r("div").animate().fadeOut({
          duration: 400,
          iterations: 1
 })
 
-_k('#box').animate().anime([
+_r('#box').animate().anime([
    {transform: 'rotate(360deg)'}
 ])
 ```
@@ -165,24 +161,24 @@ this uses fetch, so the options are the same as fetch. However, method is alread
 ## .remote(url).get(options)
 
 ```javascript
- const r = await _k().remote("https://api.sampleapis.com/coffee/hot").get();
+ const r = await _r().remote("https://api.sampleapis.com/coffee/hot").get();
 ```
 
 ## .remote(url).post(options)
 
 ```javascript
- const r = await _k().remote("https://api.sampleapis.com/coffee/hot").post();
+ const r = await _r().remote("https://api.sampleapis.com/coffee/hot").post();
 ```
 
 ## .remote(url).put(options)
 
 ```javascript
- const r = await _k().remote("https://api.sampleapis.com/coffee/hot/1").put();
+ const r = await _r().remote("https://api.sampleapis.com/coffee/hot/1").put();
 ```
 
 ## .remote(url).delete(options)
 
 ```javascript
- const r = await _k().remote("https://api.sampleapis.com/coffee/hot/1").delete();
+ const r = await _r().remote("https://api.sampleapis.com/coffee/hot/1").delete();
 ```
 
