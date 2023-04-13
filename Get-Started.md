@@ -2,13 +2,9 @@
 
 ### CDN
 ```html
-<script src="https://cdn.jsdelivr.net/gh/UnSetSoft/Ryunix/dist/ryunix.min.js"></script>
+<script src="https://cdn.skypack.dev/@unsetsoft/ryunix" type="module"></script>
 
-<!-- by means of a specific version
-<script src="https://cdn.jsdelivr.net/gh/UnSetSoft/Ryunix@[version]/dist/ryunix.min.js"></script>
--->
 ```
-> You can check the list of versions [here](https://www.jsdelivr.com/package/gh/UnSetSoft/Ryunix?nav=config), or [here](https://github.com/UnSetSoft/Ryunix/releases). Note that importing with the unversioned option may not have all the latest changes, as jsdelivr takes time to process the changes in the code. 
 
 # API
 
@@ -151,7 +147,20 @@ _r('#box').animate().anime([
    {transform: 'rotate(360deg)'}
 ])
 ```
+## .useStore()
 
+The function returns a new instance of a Store object with a specified value and hooks it. @param [val=null] - The val parameter is an optional initial value that can be passed to the Store constructor. If no value is provided, the store will be initialized with a null value.
+
+```javascript
+let [counter, setCounter] = _r().useStore(0);
+_r("#count").insertTXT(`${counter}`);
+
+_r("#increment").event("click", () => {
+  counter++;
+  setCounter(counter);
+  _r("#count").insertTXT(`${counter}`);
+});
+```
 
 
 # API Remote
