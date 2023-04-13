@@ -115,12 +115,12 @@ _r("div").append("Hello world!",p)
 
 The remove() function removes the element from the DOM.
 
-## .useStore()
+## .storage()
 
 The function returns a new instance of a Store object with a specified value and hooks it. @param [val=null] - The val parameter is an optional initial value that can be passed to the Store constructor. If no value is provided, the store will be initialized with a null value.
 
 ```javascript
-let [counter, setCounter] = _r().useStore(0);
+let [counter, setCounter] = _r().storage(0);
 _r("#count").insertTXT(`${counter}`);
 
 _r("#increment").event("click", () => {
