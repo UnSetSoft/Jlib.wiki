@@ -1,8 +1,8 @@
-# What's Ryunix?
+# What's jlib?
 
 This library is based on Jquery, because jquery is somewhat outdated is that this clone is born. 
 
-Ryunix works in the same way as jquery, however, many of the events or functions of jquery are not recreated here. Either to simplify the code, Ryunix is easy and fast to use. 
+jlib works in the same way as jquery, however, many of the events or functions of jquery are not recreated here. Either to simplify the code, jlib is easy and fast to use. 
 
 
 ## Some examples
@@ -12,7 +12,7 @@ Ryunix works in the same way as jquery, however, many of the events or functions
 Get the `nav` element and assign the class `active`
 
 ```javascript
-_r("nav").addClass("active")
+Jlib("nav").addClass("active")
 ```
 
 ### Event handlers
@@ -20,12 +20,12 @@ _r("nav").addClass("active")
 A button when receiving the event click calls to a remote api and consumes from it the information, then it proceeds to paint it in html.
 
 ```javascript
-_r("button").event('click', async () => {
+Jlib("button").event('click', async () => {
 
-      const r = await _r().remote("https://api.sampleapis.com/coffee/hot").get();
+      const r = await Jlib().remote("https://api.sampleapis.com/coffee/hot").get();
 
       r.map(r => {
-                  _r('#coffe').insertHTML(`<li><b>${r.title}:</b> ${r.description}</li>`)
+                  Jlib('#coffe').insertHTML(`<li><b>${r.title}:</b> ${r.description}</li>`)
             })
 
 })
@@ -36,5 +36,5 @@ _r("button").event('click', async () => {
 Using Remote call to an api using `get()` method
 
 ```javascript
-_r().remote("https://api.sampleapis.com/coffee/hot").get();
+Jlib().remote("https://api.sampleapis.com/coffee/hot").get();
 ```
