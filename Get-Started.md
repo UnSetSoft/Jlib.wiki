@@ -2,7 +2,7 @@
 
 ### CDN
 ```html
-<script src="https://cdn.skypack.dev/@unsetsoft/ryunix" type="module"></script>
+<script src="https://cdn.skypack.dev/@unsetsoft/jlib" type="module"></script>
 
 ```
 
@@ -13,8 +13,8 @@
 If the DOM is ready, run the function, otherwise wait until it is ready and then run the function.
 
 ```javascript
-_r().load(() => {
-   _r("nav").addClass("active")
+Jlib().load(() => {
+   Jlib("nav").addClass("active")
 })
 ```
 
@@ -55,7 +55,7 @@ This function replaces the class name of the element with the new class name
 This function returns the dataset of the single element.
 
 ```javascript
-const { tag } = _r('#hot').getDataSet()
+const { tag } = Jlib('#hot').getDataSet()
 ```
 
 ## .getDataSets()
@@ -63,7 +63,7 @@ const { tag } = _r('#hot').getDataSet()
 Same has `.getDataSet()` but, this get data from all elements.
 
 ```javascript
-const { tag } = _r('button').getDataSets()
+const { tag } = Jlib('button').getDataSets()
 ```
 
 ## .removeChildrens()
@@ -75,7 +75,7 @@ It removes all the children of the element.
 This function returns true if the element has the class, and false if it doesn't.
 
 ```javascript
-if (_r("nav").hasClass("active")){
+if (Jlib("nav").hasClass("active")){
   console.log("The nav is actived!")
 }
 
@@ -90,10 +90,10 @@ If the first argument is a string, then set the style property of the element to
 
 ```javascript
 
-_r("#box").style("opacity", 0.5)
+Jlib("#box").style("opacity", 0.5)
 
-// _r("#box").style("width", "200px")
-/* _r("#box").style({
+// Jlib("#box").style("width", "200px")
+/* Jlib("#box").style({
    width : "200px",
    height: "200px",
    background: "red"
@@ -107,31 +107,13 @@ The append function takes a child element and appends it to the current element.
 ```javascript
 
 const p = document.createElement("p")
-_r("div").append("Hello world!",p)
+Jlib("div").append("Hello world!",p)
 
 ```
 
 ## .remove()
 
 The remove() function removes the element from the DOM.
-
-## .storage()
-
-The function returns a new instance of a Store object with a specified value and hooks it. @param [val=null] - The val parameter is an optional initial value that can be passed to the Store constructor. If no value is provided, the store will be initialized with a null value.
-
-```javascript
-let [counter, setCounter] = _r().storage(0);
-_r("#count").insertTXT(`${counter}`);
-
-_r("#increment").event("click", () => {
-  counter++;
-  setCounter(counter);
-  _r("#count").insertTXT(`${counter}`);
-});
-```
-
-
-
 
 ***
 
@@ -156,17 +138,17 @@ The animate function takes two arguments, keyframes and opt, and returns the ele
 
 ### Examples
 ```javascript
-_r("div").animate().fadeIn({
+Jlib("div").animate().fadeIn({
          duration: 400,
          iterations: 1
 })
 
-_r("div").animate().fadeOut({
+Jlib("div").animate().fadeOut({
          duration: 400,
          iterations: 1
 })
 
-_r('#box').animate().anime([
+Jlib('#box').animate().anime([
    {transform: 'rotate(360deg)'}
 ])
 ```
@@ -182,24 +164,24 @@ this uses fetch, so the options are the same as fetch. However, method is alread
 ## .remote(url).get(options)
 
 ```javascript
- const r = await _r().remote("https://api.sampleapis.com/coffee/hot").get();
+ const r = await Jlib().remote("https://api.sampleapis.com/coffee/hot").get();
 ```
 
 ## .remote(url).post(options)
 
 ```javascript
- const r = await _r().remote("https://api.sampleapis.com/coffee/hot").post();
+ const r = await Jlib().remote("https://api.sampleapis.com/coffee/hot").post();
 ```
 
 ## .remote(url).put(options)
 
 ```javascript
- const r = await _r().remote("https://api.sampleapis.com/coffee/hot/1").put();
+ const r = await Jlib().remote("https://api.sampleapis.com/coffee/hot/1").put();
 ```
 
 ## .remote(url).delete(options)
 
 ```javascript
- const r = await _r().remote("https://api.sampleapis.com/coffee/hot/1").delete();
+ const r = await Jlib().remote("https://api.sampleapis.com/coffee/hot/1").delete();
 ```
 
